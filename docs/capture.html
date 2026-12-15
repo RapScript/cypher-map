@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>capture</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  html { width:1080px; margin:0; padding:0; background:#0f1115; overflow:hidden; }
+  body { margin:0; padding:0; width:1080px; background:#0f1115; overflow:hidden; position:relative; }
+  body.post { height:1350px; }
+  body.story { height:1920px; }
+  #map { position:absolute; left:0; top:0; width:100%; height:100%; background:#0f1115; }
+  .leaflet-control-zoom { display:none !important; }
+  .leaflet-control-attribution { font-size:9px; opacity:.65; }
+  #title {
+    position:absolute; left:0; right:0; top:0; display:none;
+    padding:26px 34px 22px; z-index:1000;
+    background:linear-gradient(180deg, rgba(15,17,21,.94) 0%, rgba(15,17,21,.82) 62%, rgba(15,17,21,0) 100%);
+    color:#eef0f4;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  #title .k { font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:#9aa3b2; font-weight:600; }
+  #title .t { font-size:30px; font-weight:800; letter-spacing:-.02em; margin-top:4px; }
+  #title .t em { font-style:normal; color:#3fb950; }
+  body.titled #title { display:block; }
+  body.story #title { padding:40px 44px 34px; }
+  body.story #title .t { font-size:38px; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="title">
+  <div class="k">Map update</div>
+  <div class="t">Muretti Map <em>Update 1.4</em></div>
+</div>
+<div id="ready" style="position:absolute;left:-9999px;top:0">loading</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var ready = document.getElementById('ready');
+  function say(t){ ready.textContent = t; }
+
+  try {
+    var q = new URLSearchParams(location.search);
+    var size = q.get('size') || 'post';
+    var crop = q.get('crop') || 'full';
+    var title = q.get('title') === '1';
+    document.body.classList.remove('story', 'post');
+    document.body.classList.add(size === 'story' ? 'story' : 'post');
+    document.body.classList.toggle('titled', title);
+
+    var north = ['varese-eden-contest','desenzano-del-garda-in-playa','asti-muretto-asti',
+                 'borgaro-torinese-muretto-borgaro','montebelluna-il-duomo-freestyle',
+                 'rovereto-la-quercia-di-rovereto'];
+    var south = ['l-aquila-aq-rumble','salerno-zero-otto-nove','capo-dorlando-cdo-cypher',
+                 'reggio-calabria-al-tempietto','pisa-pera-battle','genova-il-muretto-di-genova'];
+    var want = crop === 'north' ? north : (crop === 'south' ? south : null);
+
+    fetch('data/additions.geojson?cb=' + Date.now())
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var map = L.map('map', { zoomControl:false, attributionControl:true, zoomSnap: 0.1 });
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 18, attribution: '&copy; OpenStreetMap'
+        }).addTo(map);
+
+        var icon = L.icon({
+          iconUrl: 'images/marker_mic.svg',
+          shadowUrl: 'images/shadow.svg',
+          iconSize: [25, 41], iconAnchor: [12, 41],
+          popupAnchor: [1, -34], shadowSize: [41, 41]
+        });
+
+        var pts = [];
+        d.features.forEach(function(f){
+          var id = (f.properties && f.properties.id) || '';
+          if (want && want.indexOf(id) === -1) return;
+          var c = f.geometry.coordinates;
+          var ll = L.latLng(c[1], c[0]);
+          pts.push(ll);
+          L.marker(ll, { icon: icon, keyboard:false }).addTo(map);
+        });
+
+        if (!pts.length) { say('empty'); return; }
+
+        var padY = title ? 74 : 46;
+        if (size === 'story') padY = title ? 120 : 54;
+        var padX = Math.round(padY / 2);
+        map.fitBounds(L.latLngBounds(pts), {
+          paddingTopLeft: [padX, padY],
+          paddingBottomRight: [padX, padY],
+          maxZoom: 9
+        });
+
+        map.whenReady(function(){
+          say('map-ready');
+          setTimeout(function(){ say('tiles-ready'); }, 2600);
+        });
+      })
+      .catch(function(e){ say('error ' + e.message); });
+  } catch (e) {
+    say('error ' + e.message);
+  }
+})();
+</script>
+</body>
+</html>

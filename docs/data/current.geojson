@@ -1,0 +1,2297 @@
+{
+  "type": "FeatureCollection",
+  "name": "Muretti d'Italia",
+  "updated": "2026-12-15",
+  "source": "https://rapscript.github.io/cypher-map/data/italy.geojson",
+  "bbox": [
+    7.3313,
+    36.9216,
+    18.1798,
+    46.4983
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Bolzano",
+        "name": "Alta Quota",
+        "url": "https://www.instagram.com/altaquota_bz",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "bolzano-alta-quota"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3548,
+          46.4983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Belluno",
+        "name": "La Galleria",
+        "url": "https://www.instagram.com/la_galleria_freestyle_bl",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "belluno-la-galleria"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2156,
+          46.1394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Morbegno",
+        "name": "Fenice Jam",
+        "url": "https://www.instagram.com/fenicejam",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "morbegno-fenice-jam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5667,
+          46.1333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Trento",
+        "name": "Scala di Trento",
+        "url": "https://www.instagram.com/scaladitrento",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "trento-scala-di-trento"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.121,
+          46.0705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Lugano",
+        "name": "WRF Lugano",
+        "url": "https://www.instagram.com/wrf.lvgano",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "lugano-wrf-lugano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9511,
+          46.0037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Fiume Veneto",
+        "name": "Tocai Cypher",
+        "url": "https://www.instagram.com/tocai.cypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "fiume-veneto-tocai-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7091,
+          45.9508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Villa Guardia",
+        "name": "Paletto di Como",
+        "url": "https://www.instagram.com/ilpalettodicomo",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "villa-guardia-paletto-di-como"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0431,
+          45.7889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Bassano del Grappa",
+        "name": "Trinità Freestyle Cypher",
+        "url": "https://www.instagram.com/trinita.freestylecypher",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "bassano-del-grappa-trinita-freestyle-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7333,
+          45.7667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Bergamo",
+        "name": "Berghem Freestyle",
+        "url": "https://www.instagram.com/berghem_freestyle",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "bergamo-berghem-freestyle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6773,
+          45.6983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Treviso",
+        "name": "Le Mura Freestyle Treviso",
+        "url": "https://www.instagram.com/le.mura.freestyle_treviso",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "treviso-le-mura-freestyle-treviso"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.243,
+          45.6669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Trieste",
+        "name": "Muretto Trieste",
+        "url": "https://www.instagram.com/trsfreestyle",
+        "weekdays": [
+          "Martedì",
+          "Giovedì"
+        ],
+        "id": "trieste-muretto-trieste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7768,
+          45.6495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Monza",
+        "name": "Marsala Bars",
+        "url": "https://www.instagram.com/marsalabars",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "monza-marsala-bars"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2744,
+          45.5845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Paderno Dugnano",
+        "name": "Rappaderno",
+        "url": "https://www.instagram.com/rappaderno.037",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "paderno-dugano-rappaderno"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.163,
+          45.5687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Vicenza",
+        "name": "Rimerie Vicentine",
+        "url": "https://www.instagram.com/rimerievicentine",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "vicenza-rimerie-vicentine"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5354,
+          45.5455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Brescia",
+        "name": "Muretto di Brescia",
+        "url": "https://www.instagram.com/muretto_dibrescia",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "brescia-muretto-di-brescia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2118,
+          45.5416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Milano",
+        "name": "Muretto",
+        "url": "https://www.instagram.com/muretto.milano",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "milano-muretto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19,
+          45.4642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Verona",
+        "name": "Mattone",
+        "url": "https://www.instagram.com/mattone_vr",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "verona-mattone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9916,
+          45.4384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Venezia",
+        "name": "Piramidi Cypher",
+        "url": "https://www.instagram.com/piramidifreestylecypher",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "venezia-piramidi-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3358,
+          45.4375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Vigonza",
+        "name": "Boschetto",
+        "url": "https://www.instagram.com/boschetto.mk",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "vigonza-boschetto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.956,
+          45.434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Padova",
+        "name": "Fungo Micelio",
+        "url": "https://www.instagram.com/fungo.micelio",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "padova-fungo-micelio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8768,
+          45.4064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Chioggia",
+        "name": "Freesta Rosa Cypher",
+        "url": "https://www.instagram.com/freestarosacypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "chioggia-freesta-rosa-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2766,
+          45.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pavia",
+        "name": "PV Cypha",
+        "url": "https://www.instagram.com/tretorripvc",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "pavia-pv-cypha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1582,
+          45.1847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Cremona",
+        "name": "Il Torrazzo di Cremona",
+        "url": "https://www.instagram.com/iltorrazzocr",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "cremona-il-torrazzo-di-cremona"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0227,
+          45.1333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Torino",
+        "name": "Regio Freestyle Torino",
+        "url": "https://www.instagram.com/regio_freestyle_torino",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "torino-regio-freestyle-torino"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6869,
+          45.0703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Moncalieri",
+        "name": "Il Muretto di Monca",
+        "url": "https://www.instagram.com/ilmurettodimonca",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "moncalieri-il-muretto-di-monca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6822,
+          44.9997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pinerolo",
+        "name": "La Fonte",
+        "url": "https://www.instagram.com/fonte_pinerolo_freestyle_",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "pinerolo-la-fonte"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3313,
+          44.8853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Ferrara",
+        "name": "Freestyle Darsena",
+        "url": "https://www.instagram.com/freestyledarsena",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "ferrara-freestyle-darsena"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6198,
+          44.8371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Parma",
+        "name": "Il Cerchio",
+        "url": "https://www.instagram.com/ilcerchio.pr",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "parma-il-cerchio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.328,
+          44.8015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Correggio",
+        "name": "Lo Stop",
+        "url": "https://www.instagram.com/stop.freestyle",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "correggio-lo-stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.78,
+          44.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Novi Ligure",
+        "name": "Jericho",
+        "url": "https://www.instagram.com/jerichocypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "novi-ligure-jericho"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.79,
+          44.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Reggio Emilia",
+        "name": "Mureggio Free",
+        "url": "https://www.instagram.com/mureggio_free",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "reggio-emilia-mureggio-free"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.63,
+          44.6979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Modena",
+        "name": "Viali Cypher",
+        "url": "https://www.instagram.com/viali_cypher",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "modena-viali-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9252,
+          44.6471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Bologna",
+        "name": "SANFRA Bolo",
+        "url": "https://www.instagram.com/sanfra.bo",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "bologna-sanfra-bolo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3426,
+          44.4949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Genova",
+        "name": "Rosse Cypher",
+        "url": "https://www.instagram.com/rossecypha",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "genova-rosse-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7454,
+          44.4283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Faenza",
+        "name": "Manfreda",
+        "url": "https://www.instagram.com/manfredacypher",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "faenza-manfreda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8836,
+          44.2856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Carrara",
+        "name": "Fortitudo Mea in Rap",
+        "url": "https://www.instagram.com/fortitudo_rap",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "carrara-fortitudo-mea-in-rap"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1006,
+          44.0795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Santarcangelo",
+        "name": "Muretto Santarcangelo",
+        "url": "https://www.instagram.com/murettosantarcangelo",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "santarcangelo-muretto-santarcangelo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4424,
+          44.0632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Imperia",
+        "name": "Muretto di Imperia",
+        "url": "https://www.instagram.com/ligunionevents",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "imperia-muretto-di-imperia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.67694,
+          43.7824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Prato",
+        "name": "Muraglia Prato",
+        "url": "https://www.instagram.com/muraglia.prato",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "prato-muraglia-prato"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.097,
+          43.8837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Viareggio",
+        "name": "Carnival",
+        "url": "https://www.instagram.com/carnival_freestyle",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "viareggio-carnival"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.25,
+          43.8667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Lucca",
+        "name": "55Centro",
+        "url": "https://www.instagram.com/55centro",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "lucca-55centro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.502,
+          43.843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pontassieve",
+        "name": "Sieveflow",
+        "url": "https://www.instagram.com/sieveflow",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "pontassieve-sieveflow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4312,
+          43.7732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Firenze",
+        "name": "Giglio",
+        "url": "https://www.instagram.com/giglio_fi",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "firenze-giglio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2558,
+          43.7696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Empoli",
+        "name": "Stadivm Technique",
+        "url": "https://www.instagram.com/stadivm_technique",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "empoli-stadivm-technique"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9453,
+          43.7169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Ancona",
+        "name": "Plaza",
+        "url": "https://www.instagram.com/tredueunoplaza",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "ancona-plaza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5189,
+          43.6158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Livorno",
+        "name": "L’Arena",
+        "url": "https://www.instagram.com/arenafreestylelivorno",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "livorno-l-arena"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3106,
+          43.5485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Siena",
+        "name": "Il Brodo",
+        "url": "https://www.instagram.com/ilbrodo_siena",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "siena-il-brodo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.33065,
+          43.31856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Perugia",
+        "name": "Muretto Perugia",
+        "url": "https://www.instagram.com/muretto.pg",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "perugia-muretto-perugia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3908,
+          43.1107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Grosseto",
+        "name": "Muretto di Grosseto",
+        "url": "https://www.instagram.com/murettodigrosseto",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "grosseto-muretto-di-grosseto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1124,
+          42.7635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Teramo",
+        "name": "Teramo Cypher",
+        "url": "https://www.instagram.com/teramocypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "teramo-teramo-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.699,
+          42.6611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pescara",
+        "name": "Freestyle Reunion Pescara",
+        "url": "https://www.instagram.com/freestylereunionpescara",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "pescara-freestyle-reunion-pescara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2161,
+          42.4618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Viterbo",
+        "name": "Barre Faul",
+        "url": "https://www.instagram.com/barre_faul",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "viterbo-barre-faul"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1047,
+          42.4178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Vasto",
+        "name": "Muretto Maledetto",
+        "url": "https://www.instagram.com/masta.muretto.vasto.freestyle",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "vasto-muretto-maledetto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.705,
+          42.1125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Guidonia (Roma)",
+        "name": "Alcyone Flow Freestyle",
+        "url": "https://www.instagram.com/alcyoneflowfreestyle",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "guidonia-roma-alcyone-flow-freestyle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.719,
+          41.9936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Roma",
+        "name": "ATENEO",
+        "url": "https://www.instagram.com/ateneorm",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "roma-ateneo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Foggia",
+        "name": "Fovea Cypher",
+        "url": "https://www.instagram.com/fgcypher",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "foggia-fovea-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5446,
+          41.4622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Barletta",
+        "name": "Colossus Cypher",
+        "url": "https://www.instagram.com/colossus.cypher",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "barletta-colossus-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2818,
+          41.319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Bari",
+        "name": "Rossani Cypher",
+        "url": "https://www.instagram.com/rossani.bari",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "bari-rossani-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8719,
+          41.1171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Bitonto",
+        "name": "Beatonto Cypher",
+        "url": "https://www.instagram.com/beatonto_cypher",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "bitonto-beatonto-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6907,
+          41.1102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Atripalda",
+        "name": "Fattaccio",
+        "url": "https://www.instagram.com/il.fattaccio_av",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "atripalda-fattaccio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.83,
+          40.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pomigliano D'Arco",
+        "name": "Gradoni",
+        "url": "https://www.instagram.com/igradoni.na",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "pomigliano-d-arco-gradoni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.39,
+          40.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Avellino",
+        "name": "Il Macello",
+        "url": "https://www.instagram.com/ilmacello.av",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "avellino-il-macello"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.79,
+          40.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Fasano",
+        "name": "YKTS Sistema",
+        "url": "https://www.instagram.com/ykts_sistema",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "fasano-ykts-sistema"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3583,
+          40.8369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Napoli",
+        "name": "A’ Mostr",
+        "url": "https://www.instagram.com/a_mostr.10",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "napoli-a-mostr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.19,
+          40.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Brindisi",
+        "name": "BR Cypher",
+        "url": "https://www.instagram.com/brcypher",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "brindisino-br-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.946,
+          40.6394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Salerno",
+        "name": "Scalette Salerno",
+        "url": "https://www.instagram.com/scalettessea",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "salerno-scalette-salerno"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.77222,
+          40.67535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Massafra",
+        "name": "Massypher",
+        "url": "https://www.instagram.com/massypher",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "massafra-massypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1138,
+          40.5825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Grottaglie",
+        "name": "Ceramicypher",
+        "url": "https://www.instagram.com/ceramicypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "grottagille-ceramicypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4333,
+          40.5367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Taranto",
+        "name": "2MARI Cypher",
+        "url": "https://www.instagram.com/2maricypher",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "taranto-2mari-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.247,
+          40.4644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Taranto",
+        "name": "Tamburi Cypher",
+        "url": "https://www.instagram.com/tamburicypher",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "taranto-tamburi-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2276,
+          40.4959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Lecce",
+        "name": "Lecce Cypher",
+        "url": "https://www.instagram.com/lecce.cypher",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "lecce-lecce-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1646,
+          40.3513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Lecce",
+        "name": "Arena Dreher",
+        "url": "https://www.instagram.com/arenadreher",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "lecce-arena-dreher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1798,
+          40.3496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Nardò",
+        "name": "Nardò Cypher",
+        "url": "https://www.instagram.com/nardo.cypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "salento-nardo-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0306,
+          40.1763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Porto Cesareo",
+        "name": "Cisaypher",
+        "url": "https://www.instagram.com/cisaypher",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "porto-cesareo-cisaypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8981,
+          40.2653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Taviano",
+        "name": "Gallari Cypher",
+        "url": "https://www.instagram.com/gallaricypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "taviano-gallari-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0833,
+          39.9833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Corigliano-Rossano",
+        "name": "Co-Ro Legacy",
+        "url": "https://www.instagram.com/co_ro_legacy_freestyle",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "corigliano-rossano-co-ro-legacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5167,
+          39.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Cosenza",
+        "name": "Versum",
+        "url": "https://www.instagram.com/versumcosenza",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "cosenza-versum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2533,
+          39.2983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Cagliari",
+        "name": "Bastione",
+        "url": "https://www.instagram.com/bastione_freestyle_cagliari",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "cagliari-bastione"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1217,
+          39.2238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Catanzaro",
+        "name": "Muretto CZ",
+        "url": "https://www.instagram.com/murettocz",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "catanzaro-muretto-cz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5877,
+          38.9098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Milazzo",
+        "name": "Bonsai Cypher",
+        "url": "https://www.instagram.com/bonsai_cypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "milazzo-bonsai-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2388,
+          38.2177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Messina",
+        "name": "Stretto Cypher",
+        "url": "https://www.instagram.com/strettocypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "messina-stretto-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.554,
+          38.1938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Palermo",
+        "name": "Muster Palermo",
+        "url": "https://www.instagram.com/musterpalermo",
+        "weekdays": [
+          "Martedì",
+          "Venerdì"
+        ],
+        "id": "palermo-muster-palermo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.36588,
+          38.11123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Catania",
+        "name": "Vulcania",
+        "url": "https://www.instagram.com/vulcania.ct",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "catania-vulcania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.083,
+          37.5079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Canicattì",
+        "name": "Trinchera",
+        "url": "https://www.instagram.com/trinchera.muretto",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "canicatti-trinchera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8508,
+          37.3592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Agrigento",
+        "name": "Underdogs",
+        "url": "https://www.instagram.com/underdogs._muretto",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "agrigento-underdogs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5765,
+          37.3111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Ragusa",
+        "name": "Heraia",
+        "url": "https://www.instagram.com/heraia.rg",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "ragusa-heraia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7194,
+          36.9216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Forlì",
+        "name": "Aurelio",
+        "url": "https://www.instagram.com/aurelio.mfc",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "forli-aurelio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0407,
+          44.2227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Chiavari",
+        "name": "Muretto di Chiavari",
+        "url": "https://www.instagram.com/muretto.di.chiavari",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "chiavari-muretto-di-chiavari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3229,
+          44.3173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "San Salvo",
+        "name": "Muretto di San Salvo",
+        "url": "https://www.instagram.com/murettosansalvo",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "san-salvo-muretto-di-san-salvo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7314,
+          42.0453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Poggio Mirteto",
+        "name": "Muretto Mirto",
+        "url": "https://www.instagram.com/murettomirto",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "poggio-mirteto-muretto-mirto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6833,
+          42.2667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Martina Franca",
+        "name": "Boombeat Cypher",
+        "url": "https://www.instagram.com/boombeat_cypher.mf",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "martina-franca-boombeat-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3381,
+          40.7021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Trapani",
+        "name": "Sale Grosso",
+        "url": "https://www.instagram.com/salegrosso_cypher",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "trapani-sale-grosso"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5107,
+          38.0159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Palermo",
+        "name": "Santo",
+        "url": "https://www.instagram.com/santocypher",
+        "weekdays": [
+          "Venerdì",
+          "Sabato"
+        ],
+        "id": "palermo-santo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.34828,
+          38.13398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Meda",
+        "name": "Medaflow",
+        "url": "https://www.instagram.com/il_muretto_di_meda",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "meda-medaflow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1608,
+          45.6591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Assemini",
+        "name": "Corso Asia Cypher",
+        "url": "https://www.instagram.com/corsoasiacypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "assemini-corso-asia-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0025,
+          39.2926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Altamura",
+        "name": "Altamuretto",
+        "url": "https://www.instagram.com/altamuretto",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "altamura-altamuretto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.55,
+          40.8167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Seregno",
+        "name": "Freestpark",
+        "url": "https://www.instagram.com/freestpark_",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "seregno-freestpark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2014,
+          45.6533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Jesi",
+        "name": "Jside Plaza",
+        "url": "https://www.instagram.com/jside_plaza",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "jesi-jside-plaza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.2462,
+          43.5238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Massa",
+        "name": "Massive Massa",
+        "url": "https://www.instagram.com/massivemassa",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "massa-massive-massa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1429,
+          44.0354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Rho",
+        "name": "Rap in Fiera",
+        "url": "https://www.instagram.com/rap_in_fiera",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "rho-rap-in-fiera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0405,
+          45.5309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Limbiate",
+        "name": "Tobagi Cypher",
+        "url": "https://www.instagram.com/tobagi_cypher",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "limbiate-tobagi-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1247,
+          45.5971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Desio",
+        "name": "RAmPe Desio",
+        "url": "https://www.instagram.com/rampe.desio",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "desio-rampe-desio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2078,
+          45.6183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Dalmine",
+        "name": "Dalmen",
+        "url": "https://www.instagram.com/dalmen_freestyle",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "dalmine-dalmen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6068,
+          45.6494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Copertino",
+        "name": "Cope Cypher",
+        "url": "https://www.instagram.com/copecypha",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "copertino-cope-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0481,
+          40.2686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Imperia",
+        "name": "Urban Park",
+        "url": "https://www.instagram.com/im_urbanpark_freestyle",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "imperia-urban-park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.03,
+          43.887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Varese",
+        "name": "Eden Contest",
+        "url": "https://www.instagram.com/edencontestvarese",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "varese-eden-contest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8264,
+          45.8175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Reggio Calabria",
+        "name": "Al Tempietto",
+        "url": "https://www.instagram.com/tempietto.cypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "reggio-calabria-al-tempietto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6423,
+          38.1053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pisa",
+        "name": "Pera Battle",
+        "url": "https://www.instagram.com/pera.freestyle.battle",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "pisa-pera-battle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4017,
+          43.7228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Capo d'Orlando",
+        "name": "CDO Cypher",
+        "url": "https://www.instagram.com/cdocypher",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "capo-dorlando-cdo-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.733,
+          38.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Salerno",
+        "name": "Zero Otto Nove",
+        "url": "https://www.instagram.com/zero_otto_nove",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "salerno-zero-otto-nove"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.76,
+          40.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Desenzano del Garda",
+        "name": "IN PLAYA",
+        "url": "https://www.instagram.com/ilmuretto_delago",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "desenzano-del-garda-in-playa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5389,
+          45.4695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Asti",
+        "name": "Muretto Asti",
+        "url": "https://www.instagram.com/farettofreestyle",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "asti-muretto-asti"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2064,
+          44.9009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Borgaro Torinese",
+        "name": "Muretto Borgaro",
+        "url": "https://www.instagram.com/murettodiborgaro",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "borgaro-torinese-muretto-borgaro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.658,
+          45.1521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "L'Aquila",
+        "name": "AQ Rumble",
+        "url": "https://www.instagram.com/aq_rumble",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "l-aquila-aq-rumble"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3995,
+          42.3505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Montebelluna",
+        "name": "Il Duomo Freestyle",
+        "url": "https://www.instagram.com/il_duomo_freestyle",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "montebelluna-il-duomo-freestyle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0453,
+          45.7763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Rovereto",
+        "name": "La Quercia di Rovereto",
+        "url": "https://www.instagram.com/querciadirove",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "rovereto-la-quercia-di-rovereto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0401,
+          45.8896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Genova",
+        "name": "Il Muretto di Genova",
+        "url": "https://www.instagram.com/arcodigenova",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "genova-il-muretto-di-genova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.945,
+          44.4031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Crema",
+        "name": "MurettoCrema",
+        "url": "https://www.instagram.com/ilmurettocrema",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "crema-murettocrema"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6874,
+          45.3629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "San Colombano al Lambro",
+        "name": "Hungry Hills",
+        "url": "",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "san-colombano-al-lambro-hungry-hills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4889,
+          45.1817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Nembro",
+        "name": "Jam di Nembro",
+        "url": "",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "nembro-jam-di-nembro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7593,
+          45.744
+        ]
+      }
+    }
+  ]
+}

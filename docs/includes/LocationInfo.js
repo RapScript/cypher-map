@@ -17,7 +17,8 @@ class LocationInfo {
         // Required properties
         this.city = this._parseString(properties.city, 'city');
         this.name = this._parseString(properties.name, 'name');
-        this.url = this._parseString(properties.url, 'url');
+        // Local patch: url is optional, two spots have no Instagram page.
+        this.url = typeof properties.url === 'string' ? properties.url.trim() : '';
 
         // Optional properties
         this.address = properties.address ? String(properties.address).trim() : '';

@@ -1,0 +1,299 @@
+{
+  "type": "FeatureCollection",
+  "name": "italy.geojson additions, 13 to 15 Dec 2026",
+  "updated": "2026-12-15",
+  "source": "italy.geojson",
+  "bbox": [
+    7.658,
+    38.1053,
+    15.6423,
+    45.8896
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Varese",
+        "name": "Eden Contest",
+        "url": "https://www.instagram.com/edencontestvarese",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "varese-eden-contest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8264,
+          45.8175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Reggio Calabria",
+        "name": "Al Tempietto",
+        "url": "https://www.instagram.com/tempietto.cypher",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "reggio-calabria-al-tempietto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6423,
+          38.1053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Pisa",
+        "name": "Pera Battle",
+        "url": "https://www.instagram.com/pera.freestyle.battle",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "pisa-pera-battle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4017,
+          43.7228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Capo d'Orlando",
+        "name": "CDO Cypher",
+        "url": "https://www.instagram.com/cdocypher",
+        "weekdays": [
+          "Sabato"
+        ],
+        "id": "capo-dorlando-cdo-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.733,
+          38.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Salerno",
+        "name": "Zero Otto Nove",
+        "url": "https://www.instagram.com/zero_otto_nove",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "salerno-zero-otto-nove"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.76,
+          40.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Desenzano del Garda",
+        "name": "IN PLAYA",
+        "url": "https://www.instagram.com/ilmuretto_delago",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "desenzano-del-garda-in-playa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5389,
+          45.4695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Asti",
+        "name": "Muretto Asti",
+        "url": "https://www.instagram.com/farettofreestyle",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "asti-muretto-asti"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2064,
+          44.9009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Borgaro Torinese",
+        "name": "Muretto Borgaro",
+        "url": "https://www.instagram.com/murettodiborgaro",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "borgaro-torinese-muretto-borgaro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.658,
+          45.1521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "L'Aquila",
+        "name": "AQ Rumble",
+        "url": "https://www.instagram.com/aq_rumble",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "l-aquila-aq-rumble"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3995,
+          42.3505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Montebelluna",
+        "name": "Il Duomo Freestyle",
+        "url": "https://www.instagram.com/il_duomo_freestyle",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "montebelluna-il-duomo-freestyle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0453,
+          45.7763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Rovereto",
+        "name": "La Quercia di Rovereto",
+        "url": "https://www.instagram.com/querciadirove",
+        "weekdays": [
+          "Martedì"
+        ],
+        "id": "rovereto-la-quercia-di-rovereto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0401,
+          45.8896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Genova",
+        "name": "Il Muretto di Genova",
+        "url": "https://www.instagram.com/arcodigenova",
+        "weekdays": [
+          "Mercoledì"
+        ],
+        "id": "genova-il-muretto-di-genova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.945,
+          44.4031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Crema",
+        "name": "MurettoCrema",
+        "url": "https://www.instagram.com/ilmurettocrema",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "crema-murettocrema"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6874,
+          45.3629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "San Colombano al Lambro",
+        "name": "Hungry Hills",
+        "url": "",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "san-colombano-al-lambro-hungry-hills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4889,
+          45.1817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Nembro",
+        "name": "Jam di Nembro",
+        "url": "",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "nembro-jam-di-nembro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7593,
+          45.744
+        ]
+      }
+    }
+  ]
+}

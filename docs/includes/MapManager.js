@@ -151,14 +151,19 @@ class MapManager {
 
     renderMapMarker(geoJsonPoint, coordinatate) {
         const markerFilename = (this.useCustomMarkers ? geoJsonPoint.properties.image : 'marker_mic.svg')
-        const icon = L.icon({
-            iconUrl: this.dataFolder + 'images/' + markerFilename,
-            iconSize: [38, 38],
-            iconAnchor: [19, 38],
-            shadowUrl: this.dataFolder + 'images/shadow.svg',
-            shadowSize: (this.useCustomMarkers ? [50, 50] : [7, 7]),
-            shadowAnchor: (this.useCustomMarkers ? [25, 22] : [3.5, 5])
-        });
+        // Local patch: avatar pins have a tip at bottom centre and no shadow.
+        let iconOptions = { iconUrl: this.dataFolder + 'images/' + markerFilename };
+        if (this.useCustomMarkers && markerFilename.indexOf('markers/') === 0) {
+            iconOptions.iconSize = [44, 56];
+            iconOptions.iconAnchor = [22, 56];
+        } else {
+            iconOptions.iconSize = [38, 38];
+            iconOptions.iconAnchor = [19, 38];
+            iconOptions.shadowUrl = this.dataFolder + 'images/shadow.svg';
+            iconOptions.shadowSize = [7, 7];
+            iconOptions.shadowAnchor = [3.5, 5];
+        }
+        const icon = L.icon(iconOptions);
         return L.marker(coordinatate, { icon: icon })
             .bindTooltip(geoJsonPoint.properties.name, { offset: [0, 0] })
     }
