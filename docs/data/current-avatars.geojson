@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Muretti d'Italia",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "https://rapscript.github.io/cypher-map/data/italy.geojson",
   "bbox": [
     7.3313,
@@ -2410,6 +2410,26 @@
         "coordinates": [
           9.7593,
           45.744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Benevento",
+        "name": "Il Sabba",
+        "url": "https://www.instagram.com/ilsabba_bn",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "benevento-il-sabba",
+        "image": "markers/benevento-il-sabba.svg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7782,
+          41.1298
         ]
       }
     }
