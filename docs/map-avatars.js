@@ -24,9 +24,8 @@ class FreestyleRapCypherMap {
     constructor(mapElementId, options = {}) {
         this.mapManager = undefined
 
-        const isLocal = true
         const cacheBuster = '?cb=' + Date.now();
-        const baseUrl = ''
+        const baseUrl = 'https://rapscript.github.io/cypher-map/'
         const cssUrl = baseUrl + 'map-style.css'
 
         CypherMapDOMHelper.loadCss('https://use.fontawesome.com/releases/v5.8.1/css/all.css')
