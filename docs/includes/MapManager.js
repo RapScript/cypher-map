@@ -46,6 +46,7 @@ class MapManager {
         mapContainer.innerHTML = '<div id="loading"><svg height="100" width="100" class="spinner"><circle cx="50" cy="50" r="20" class="inner-circle" /></svg></div>'
 
         this.map = this.createMap(mapElementId, options);
+        this.map.on('zoomend', () => this.updateMarkerSizes());
     }
 
     createMap(mapElementId, { mapBoxKey, mapBoxStyle, isFullScreen }) {
@@ -149,13 +150,19 @@ class MapManager {
         layer.bindPopup(html, { offset: [0, -30] });
     }
 
-    renderMapMarker(geoJsonPoint, coordinatate) {
-        const markerFilename = (this.useCustomMarkers ? geoJsonPoint.properties.image : 'marker_mic.svg')
-        // Local patch: avatar pins have a tip at bottom centre and no shadow.
+    pinIconOptions(markerFilename, zoom) {
         let iconOptions = { iconUrl: this.dataFolder + 'images/' + markerFilename };
         if (this.useCustomMarkers && markerFilename.indexOf('markers/') === 0) {
-            iconOptions.iconSize = [44, 56];
-            iconOptions.iconAnchor = [22, 56];
+            if (zoom <= 5) {
+                iconOptions.iconSize = [24, 31];
+                iconOptions.iconAnchor = [12, 31];
+            } else if (zoom === 6) {
+                iconOptions.iconSize = [32, 40];
+                iconOptions.iconAnchor = [16, 40];
+            } else {
+                iconOptions.iconSize = [44, 56];
+                iconOptions.iconAnchor = [22, 56];
+            }
         } else {
             iconOptions.iconSize = [38, 38];
             iconOptions.iconAnchor = [19, 38];
@@ -163,9 +170,29 @@ class MapManager {
             iconOptions.shadowSize = [7, 7];
             iconOptions.shadowAnchor = [3.5, 5];
         }
-        const icon = L.icon(iconOptions);
-        return L.marker(coordinatate, { icon: icon })
-            .bindTooltip(geoJsonPoint.properties.name, { offset: [0, 0] })
+        return iconOptions;
+    }
+
+    updateMarkerSizes() {
+        if (!this.markerLayer || typeof this.markerLayer.eachLayer !== 'function') return;
+        const zoom = this.map.getZoom();
+        this.markerLayer.eachLayer((layer) => {
+            if (layer._pinFilename && layer.setIcon) {
+                layer.setIcon(L.icon(this.pinIconOptions(layer._pinFilename, zoom)));
+            }
+        });
+    }
+
+    renderMapMarker(geoJsonPoint, coordinatate) {
+        const markerFilename = (this.useCustomMarkers ? geoJsonPoint.properties.image : 'marker_mic.svg')
+        const zoom = this.map ? this.map.getZoom() : 7;
+        const icon = L.icon(this.pinIconOptions(markerFilename, zoom));
+        const marker = L.marker(coordinatate, { icon: icon })
+            .bindTooltip(geoJsonPoint.properties.name, { offset: [0, 0] });
+        if (this.useCustomMarkers && markerFilename.indexOf('markers/') === 0) {
+            marker._pinFilename = markerFilename;
+        }
+        return marker;
     }
 
     setMarkerLayer(layer, map, zoomToSelection = false) {
