@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Muretti d'Italia",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "source": "https://rapscript.github.io/cypher-map/data/italy.geojson",
   "bbox": [
     7.3313,
@@ -2430,6 +2430,86 @@
         "coordinates": [
           14.7782,
           41.1298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "San Mauro Torinese",
+        "name": "San Mauretto Freestyle",
+        "url": "https://www.instagram.com/san_mauretto_freestyle",
+        "weekdays": [
+          "Giovedì"
+        ],
+        "id": "san-mauro-torinese-san-mauretto-freestyle",
+        "image": "markers/san-mauro-torinese-san-mauretto-freestyle.svg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.762,
+          45.1044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Apricena",
+        "name": "Apricena Cypher Full Effect",
+        "url": "https://www.instagram.com/apricenacypher",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "apricena-apricena-cypher-full-effect",
+        "image": "markers/apricena-apricena-cypher-full-effect.svg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4437,
+          41.7839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Aversa",
+        "name": "O Pilastr",
+        "url": "https://www.instagram.com/opilastr",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "aversa-o-pilastr",
+        "image": "markers/aversa-o-pilastr.svg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2049,
+          40.9732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Sassari",
+        "name": "Muretto Freestyle Sassari",
+        "url": "https://www.instagram.com/muretto.freestyle.sassari",
+        "weekdays": [
+          "Domenica"
+        ],
+        "id": "sassari-muretto-freestyle-sassari",
+        "image": "markers/sassari-muretto-freestyle-sassari.svg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5613,
+          40.7235
         ]
       }
     }
