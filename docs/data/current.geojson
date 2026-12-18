@@ -2334,6 +2334,25 @@
     {
       "type": "Feature",
       "properties": {
+        "city": "Apricena",
+        "name": "Apricena Cypher Full Effect",
+        "url": "https://www.instagram.com/apricenacypher",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "apricena-apricena-cypher-full-effect"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4437,
+          41.7839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "city": "Aversa",
         "name": "O Pilastr",
         "url": "https://www.instagram.com/opilastr",
