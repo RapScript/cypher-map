@@ -7,7 +7,7 @@
     7.762,
     37.4903,
     15.4437,
-    45.1044
+    46.0635
   ],
   "features": [
     {
@@ -103,6 +103,44 @@
         "coordinates": [
           14.0633,
           37.4903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Udine",
+        "name": "Kantiere Cypher",
+        "url": "https://www.instagram.com/kantiere.cypher",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "udine-kantiere-cypher"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.2358,
+          46.0635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Biella",
+        "name": "Piazzo Freestyle",
+        "url": "https://www.instagram.com/piazzo_freestyle_biella",
+        "weekdays": [
+          "Venerdì"
+        ],
+        "id": "biella-piazzo-freestyle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0869,
+          45.567
         ]
       }
     }
