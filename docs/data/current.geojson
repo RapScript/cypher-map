@@ -2387,6 +2387,25 @@
           40.7235
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "Caltanissetta",
+        "name": "Kalata Muretto",
+        "url": "https://www.instagram.com/kalata.muretto",
+        "weekdays": [
+          "Lunedì"
+        ],
+        "id": "caltanissetta-kalata-muretto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0633,
+          37.4903
+        ]
+      }
     }
   ]
 }
