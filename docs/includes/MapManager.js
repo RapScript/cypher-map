@@ -132,22 +132,85 @@ class MapManager {
         return address.replace(', ', '<br>')
     }
 
+    escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, (ch) => ({
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            '"': '&quot;',
+            "'": '&#39;'
+        })[ch]);
+    }
+
+    socialAccount(url) {
+        try {
+            const parsed = new URL(url);
+            return parsed.pathname.split('/').filter(s => s.length > 0)[0] || '';
+        } catch (e) {
+            return '';
+        }
+    }
+
+    buildDetailHtml(p) {
+        const name = this.escapeHtml(p.name);
+        const avatar = (p.url && p.id)
+            ? '<img class="muretto-popup-avatar" src="images/avatars/' + encodeURIComponent(p.id) + '.jpg" alt="" onerror="this.style.display=\'none\'">'
+            : '';
+        let html = '<div class="muretto-popup">';
+        html += '<div class="muretto-popup-top">';
+        html += '<div class="muretto-popup-head">';
+        html += '<h3 class="muretto-popup-name">' + name + '</h3>';
+        if (p.city || (p.weekdays && p.weekdays.length > 0)) {
+            html += '<div class="muretto-popup-meta">';
+            html += avatar;
+            html += '<div class="muretto-popup-meta-text">';
+            if (p.city) {
+                html += '<p class="muretto-popup-city"><i class="fas fa-map-marker-alt"></i><span>' + this.escapeHtml(p.city) + '</span></p>';
+            }
+            if (p.weekdays && p.weekdays.length > 0) {
+                html += '<div class="muretto-popup-days">';
+                html += p.weekdays.map(day => '<span class="muretto-popup-day">' + this.escapeHtml(this.formatWeekdays([day])) + '</span>').join('');
+                html += '</div>';
+            }
+            html += '</div></div>';
+        }
+        html += '</div></div>';
+        if (p.address) {
+            html += '<p class="muretto-popup-address">' + this.formatAddress(this.escapeHtml(p.address)) + '</p>';
+        }
+        if (p.url) {
+            const account = this.socialAccount(p.url);
+            html += '<a class="muretto-popup-link" href="' + this.escapeHtml(p.url) + '" target="_blank" rel="noopener">';
+            html += '<i class="fab fa-instagram"></i><span class="muretto-popup-link-text">';
+            html += '<span class="muretto-popup-link-label">Instagram</span>';
+            if (account) html += '<span class="muretto-popup-link-handle">@' + this.escapeHtml(account) + '</span>';
+            html += '</span></a>';
+        }
+        html += '</div>';
+        return html;
+    }
+
+    bindNameTooltip(marker, name) {
+        marker.unbindTooltip();
+        marker.bindTooltip(name, {
+            offset: [0, 0],
+            direction: 'bottom',
+            opacity: 1,
+            className: 'muretto-name-tooltip',
+            interactive: false
+        });
+    }
+
     onEachMapFeature(feature, layer) {
         if (!feature.properties || !feature.properties.name) return;
 
-        const p = feature.properties;
-        let html = '<h3>' + p.name + '</h3>';
-
-        if (p.weekdays && p.weekdays.length > 0) {
-            html += '<p class="weekdays">' + this.formatWeekdays(p.weekdays) + '</p>';
-        }
-
-        if (p.address) html += '<p class="address">' + this.formatAddress(p.address) + '</p>';
-        else if (p.city) html += '<p class="address">' + p.city + '</p>';
-
-        if (p.url) html += '<p class="link">' + this.formatSocialLink(p.url) + '</p>';
-
-        layer.bindPopup(html, { offset: [0, -30] });
+        layer.bindPopup(this.buildDetailHtml(feature.properties), {
+            offset: [0, -30],
+            className: 'muretto-detail-popup',
+            minWidth: 0,
+            maxWidth: 1000,
+            autoPanPadding: [18, 18]
+        });
     }
 
     pinIconOptions(markerFilename, zoom) {
@@ -187,8 +250,18 @@ class MapManager {
         const markerFilename = (this.useCustomMarkers ? geoJsonPoint.properties.image : 'marker_mic.svg')
         const zoom = this.map ? this.map.getZoom() : 7;
         const icon = L.icon(this.pinIconOptions(markerFilename, zoom));
-        const marker = L.marker(coordinatate, { icon: icon })
-            .bindTooltip(geoJsonPoint.properties.name, { offset: [0, 0] });
+        const marker = L.marker(coordinatate, { icon: icon });
+        const name = geoJsonPoint.properties.name;
+        this.bindNameTooltip(marker, name);
+        marker.on('click', () => {
+            marker.unbindTooltip();
+        });
+        marker.on('popupopen', () => {
+            marker.closeTooltip();
+        });
+        marker.on('popupclose', () => {
+            this.bindNameTooltip(marker, name);
+        });
         if (this.useCustomMarkers && markerFilename.indexOf('markers/') === 0) {
             marker._pinFilename = markerFilename;
         }
