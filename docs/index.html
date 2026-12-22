@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="it">
 
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1 user-scalable=no">
 
-    <title>Freestyle Cypher Map - by RapScript</title>
+    <title>Muretti d'Italia · Freestyle Cypher Map by RapScript</title>
 
-    <meta property="og:title" content="Freestyle Cypher Map - by RapScript" />
-    <meta property="og:locale" content="en_US" />
-    <meta name="description" content="An interactive map of freestyle rap cyphers in Europe." />
-    <meta property="og:description" content="An interactive map of freestyle rap cyphers in Europe." />
+    <meta property="og:title" content="Muretti d'Italia · Freestyle Cypher Map by RapScript" />
+    <meta property="og:locale" content="it_IT" />
+    <meta name="description" content="Mappa interattiva dei muretti freestyle e battle rap in Italia." />
+    <meta property="og:description" content="Mappa interattiva dei muretti freestyle e battle rap in Italia." />
     <link rel="canonical" href="https://rapscript.github.io/cypher-map/" />
     <meta property="og:url" content="https://rapscript.github.io/cypher-map/" />
     <!--<meta property="og:image"
@@ -29,12 +29,46 @@
             text-align: center;
             margin-top: 2em;
         }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            z-index: 2000;
+            background: #fff;
+            color: #111;
+            padding: .6rem .8rem;
+            border: 2px solid #111;
+            font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        .skip-link:focus {
+            left: .5rem;
+            top: .5rem;
+        }
+
+        .sr-only {
+            position: absolute !important;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
     </style>
 </head>
 
 <body>
-    <div id="mapid" style="height: 100%"></div>
-    <script src="map-avatars.js?v=2026-12-16"></script>
+    <h1 class="sr-only">Mappa interattiva dei muretti d'Italia</h1>
+    <p class="sr-only" id="mappa-aiuto">Usa Tab per entrare nella mappa sul marker attivo. Frecce destra o giù per il marker successivo, sinistra o su per il precedente. Premi Invio per aprire i dettagli. Dentro i dettagli le frecce cambiano marker, Tab raggiunge il link Instagram e Esc chiude tornando al marker. Tab esce dalla mappa verso il controllo successivo.</p>
+    <p class="sr-only" id="map-status" aria-live="polite">Caricamento mappa.</p>
+    <div id="mapid" role="region" aria-label="Mappa dei muretti d'Italia" aria-describedby="mappa-aiuto" style="height: 100%"></div>
+    <p class="muretto-map-hint" id="map-hint" aria-hidden="true">Frecce: scorri marker · Invio: dettagli · Tab: esci</p>
+    <noscript><p>La mappa richiede JavaScript.</p></noscript>
+    <script src="map-avatars.js?v=2026-12-22"></script>
     <script>
         var map = new FreestyleRapCypherMap('mapid', {
             // clusterBelowZoom: 15,

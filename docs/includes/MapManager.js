@@ -35,6 +35,8 @@ class MapManager {
         this.currentCategory = 'all'
         this.map = undefined
         this.markerLayer = undefined
+        this.activeMarker = undefined
+        this.keyboardMarkers = []
         this.useClustering = (this.clusterZoom !== undefined && typeof (this.clusterZoom) == 'number')
         // GeoJSON data parsed from .geojson file.
         this.geoJson = undefined
@@ -56,10 +58,13 @@ class MapManager {
 
         const map = L.map(mapElementId, {
             zoomControl: false,
+            keyboard: false,
             scrollWheelZoom: isFullScreen || (mapHeight / windowHeight) < 0.85,
             dragging: isFullScreen || !L.Browser.mobile,
             tap: isFullScreen || !L.Browser.mobile,
         }).setView([51.3396955, 12.3730747], 13);
+        const mapContainer = document.getElementById(mapElementId);
+        if (mapContainer) mapContainer.setAttribute('tabindex', '-1');
 
         L.control.zoom({ position: 'bottomleft' }).addTo(map)
 
@@ -180,8 +185,9 @@ class MapManager {
         }
         if (p.url) {
             const account = this.socialAccount(p.url);
-            html += '<a class="muretto-popup-link" href="' + this.escapeHtml(p.url) + '" target="_blank" rel="noopener">';
-            html += '<i class="fab fa-instagram"></i><span class="muretto-popup-link-text">';
+            const linkLabel = 'Instagram di ' + p.name + (p.city ? ', ' + p.city : '');
+            html += '<a class="muretto-popup-link" href="' + this.escapeHtml(p.url) + '" target="_blank" rel="noopener" aria-label="' + this.escapeHtml(linkLabel) + '">';
+            html += '<i class="fab fa-instagram" aria-hidden="true"></i><span class="muretto-popup-link-text">';
             html += '<span class="muretto-popup-link-label">Instagram</span>';
             if (account) html += '<span class="muretto-popup-link-handle">@' + this.escapeHtml(account) + '</span>';
             html += '</span></a>';
@@ -246,21 +252,205 @@ class MapManager {
         });
     }
 
+    getVisibleMarkers() {
+        if (!this.markerLayer || typeof this.markerLayer.getLayers !== 'function') return [];
+        return this.markerLayer.getLayers().filter((layer) => layer instanceof L.Marker && layer.getElement());
+    }
+
+    getOrderedMarkers() {
+        const markers = this.getVisibleMarkers().slice();
+        markers.sort((a, b) => {
+            const aLatLng = a.getLatLng();
+            const bLatLng = b.getLatLng();
+            const aBand = Math.round(aLatLng.lat);
+            const bBand = Math.round(bLatLng.lat);
+            if (aBand !== bBand) return bBand - aBand;
+            if (aLatLng.lng !== bLatLng.lng) return aLatLng.lng - bLatLng.lng;
+            if (aLatLng.lat !== bLatLng.lat) return bLatLng.lat - aLatLng.lat;
+            return (a._a11yBaseLabel || '').localeCompare(b._a11yBaseLabel || '', 'it');
+        });
+        return markers;
+    }
+
+    setActiveMarker(marker) {
+        if (!marker) return;
+        this.activeMarker = marker;
+        this.getVisibleMarkers().forEach((layer) => {
+            const el = layer.getElement();
+            if (!el) return;
+            el.setAttribute('tabindex', layer === marker ? '0' : '-1');
+        });
+    }
+
+    getAdjacentMarker(fromMarker, key) {
+        const markers = this.keyboardMarkers && this.keyboardMarkers.length ? this.keyboardMarkers : this.getOrderedMarkers();
+        if (markers.length < 2) return null;
+        let index = markers.indexOf(fromMarker);
+        if (index === -1) index = 0;
+        const forward = key === 'ArrowRight' || key === 'ArrowDown';
+        const nextIndex = forward
+            ? (index + 1) % markers.length
+            : (index - 1 + markers.length) % markers.length;
+        return markers[nextIndex];
+    }
+
+    setupKeyboardNavigation() {
+        document.body.classList.remove('muretto-marker-focused');
+        const markers = this.getOrderedMarkers();
+        this.keyboardMarkers = markers;
+        markers.forEach((marker, index) => {
+            const el = marker.getElement();
+            if (!el) return;
+            const baseLabel = marker._a11yBaseLabel || el.getAttribute('aria-label') || '';
+            const label = baseLabel + ', ' + (index + 1) + ' di ' + markers.length;
+            marker._a11yFullLabel = label;
+            el.setAttribute('aria-label', label);
+            el.setAttribute('alt', label);
+            el.setAttribute('tabindex', '-1');
+        });
+        if (markers.length > 0) {
+            this.setActiveMarker(markers[0]);
+        } else {
+            this.activeMarker = undefined;
+        }
+    }
+
+    moveMarkerFocus(fromMarker, key) {
+        if (!this.map) return;
+        const next = this.getAdjacentMarker(fromMarker, key);
+        if (!next) return;
+        const el = next.getElement();
+        if (!el) return;
+        this.setActiveMarker(next);
+        el.focus({ preventScroll: true });
+        if (typeof this.map.panInside === 'function') {
+            this.map.panInside(next.getLatLng(), { padding: [60, 60], animate: false });
+        } else {
+            this.map.panTo(next.getLatLng(), { animate: false });
+        }
+    }
+
+    moveDetailFocus(fromMarker, key) {
+        if (!this.map) return;
+        const next = this.getAdjacentMarker(fromMarker, key);
+        if (!next) return;
+        this._suppressPopupRefocus = true;
+        this.setActiveMarker(next);
+        next.openPopup();
+        if (typeof this.map.panInside === 'function') {
+            this.map.panInside(next.getLatLng(), { padding: [80, 80], animate: false });
+        } else {
+            this.map.panTo(next.getLatLng(), { animate: false });
+        }
+        setTimeout(() => { this._suppressPopupRefocus = false; }, 250);
+    }
+
+    handleMarkerKeydown(event, marker) {
+        if (event.key === 'ArrowUp' || event.key === 'ArrowDown' || event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+            event.preventDefault();
+            event.stopPropagation();
+            this.moveMarkerFocus(marker, event.key);
+            return;
+        }
+        if (event.key === ' ' || event.key === 'Spacebar') {
+            event.preventDefault();
+            event.stopPropagation();
+            marker.openPopup();
+        }
+    }
+
     renderMapMarker(geoJsonPoint, coordinatate) {
         const markerFilename = (this.useCustomMarkers ? geoJsonPoint.properties.image : 'marker_mic.svg')
         const zoom = this.map ? this.map.getZoom() : 7;
         const icon = L.icon(this.pinIconOptions(markerFilename, zoom));
-        const marker = L.marker(coordinatate, { icon: icon });
-        const name = geoJsonPoint.properties.name;
+        const props = geoJsonPoint.properties;
+        const name = props.name;
+        const days = Array.isArray(props.weekdays) ? props.weekdays.join(', ') : '';
+        const markerLabel = [name, props.city, days].filter(Boolean).join(', ');
+        const marker = L.marker(coordinatate, { icon: icon, keyboard: true, alt: markerLabel });
+        marker._a11yBaseLabel = markerLabel;
         this.bindNameTooltip(marker, name);
+        marker.on('add', () => {
+            const el = marker.getElement();
+            if (!el) return;
+            el.setAttribute('role', 'button');
+            el.setAttribute('aria-label', markerLabel);
+            el.setAttribute('aria-haspopup', 'dialog');
+            el.setAttribute('aria-expanded', 'false');
+            el.setAttribute('tabindex', '-1');
+            el.addEventListener('focus', () => {
+                this.setActiveMarker(marker);
+                document.body.classList.add('muretto-marker-focused');
+            });
+            el.addEventListener('blur', () => {
+                setTimeout(() => {
+                    const active = document.activeElement;
+                    if (!active || !active.classList || !active.classList.contains('leaflet-marker-icon')) {
+                        document.body.classList.remove('muretto-marker-focused');
+                    }
+                }, 0);
+            });
+            el.addEventListener('keydown', (event) => this.handleMarkerKeydown(event, marker));
+        });
         marker.on('click', () => {
             marker.unbindTooltip();
         });
-        marker.on('popupopen', () => {
+        marker.on('popupopen', (event) => {
             marker.closeTooltip();
+            const popupEl = event.popup.getElement();
+            const markerEl = marker.getElement();
+            if (!popupEl) return;
+            popupEl.setAttribute('role', 'dialog');
+            popupEl.setAttribute('aria-modal', 'false');
+            popupEl.setAttribute('aria-label', marker._a11yFullLabel || markerLabel);
+            popupEl.setAttribute('tabindex', '-1');
+            const closeBtn = popupEl.querySelector('.leaflet-popup-close-button');
+            if (closeBtn) closeBtn.setAttribute('aria-label', 'Chiudi dettagli');
+            if (markerEl) markerEl.setAttribute('aria-expanded', 'true');
+            const handlePopupKeydown = (keyEvent) => {
+                if (keyEvent.key === 'Escape') {
+                    keyEvent.preventDefault();
+                    keyEvent.stopPropagation();
+                    marker.closePopup();
+                    return;
+                }
+                if (keyEvent.key === 'ArrowRight' || keyEvent.key === 'ArrowDown' || keyEvent.key === 'ArrowLeft' || keyEvent.key === 'ArrowUp') {
+                    keyEvent.preventDefault();
+                    keyEvent.stopPropagation();
+                    this.moveDetailFocus(marker, keyEvent.key);
+                    return;
+                }
+                if (keyEvent.key !== 'Tab') return;
+                const focusable = Array.from(popupEl.querySelectorAll('a[href], button, [tabindex]:not([tabindex="-1"])'))
+                    .filter((el) => el.offsetParent !== null);
+                if (focusable.length === 0) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                const active = document.activeElement;
+                if (keyEvent.shiftKey && (active === first || active === popupEl)) {
+                    keyEvent.preventDefault();
+                    last.focus();
+                } else if (!keyEvent.shiftKey && active === last) {
+                    keyEvent.preventDefault();
+                    first.focus();
+                }
+            };
+            popupEl.addEventListener('keydown', handlePopupKeydown);
+            popupEl.addEventListener('popupremove', () => {
+                popupEl.removeEventListener('keydown', handlePopupKeydown);
+            }, { once: true });
+            document.body.classList.remove('muretto-marker-focused');
+            popupEl.focus({ preventScroll: true });
+            this._suppressPopupRefocus = false;
         });
-        marker.on('popupclose', () => {
+        marker.on('popupclose', (event) => {
             this.bindNameTooltip(marker, name);
+            const popupEl = event.popup && event.popup.getElement ? event.popup.getElement() : null;
+            const markerEl = marker.getElement();
+            if (markerEl) markerEl.setAttribute('aria-expanded', 'false');
+            if (!this._suppressPopupRefocus && popupEl && (popupEl.contains(document.activeElement) || document.activeElement === document.body)) {
+                if (markerEl) markerEl.focus({ preventScroll: true });
+            }
         });
         if (this.useCustomMarkers && markerFilename.indexOf('markers/') === 0) {
             marker._pinFilename = markerFilename;
@@ -283,6 +473,7 @@ class MapManager {
                 markers.addLayer(layer)
                 this.markerLayer = markers
                 map.addLayer(markers)
+                this.setupKeyboardNavigation()
             }
 
             if (L.markerClusterGroup === undefined) {
@@ -299,6 +490,9 @@ class MapManager {
 
         if (zoomToSelection) {
             map.fitBounds(L.featureGroup([this.markerLayer]).getBounds())
+        }
+        if (!this.useClustering) {
+            this.setupKeyboardNavigation()
         }
     }
 
@@ -347,8 +541,8 @@ class MapManager {
             control.onAdd = (map) => {
                 const div = L.DomUtil.create('div', 'command');
 
-                let categorySelection = '<form><div class="select-wrapper fa fa-angle-down"><select id="category-selection" name="category">'
-                categorySelection += '<option value="all">tutti</option>'
+                let categorySelection = '<form><label class="sr-only" for="category-selection">Filtra per giorno</label><div class="select-wrapper fa fa-angle-down"><select id="category-selection" name="category">'
+                categorySelection += '<option value="all">Tutti i giorni</option>'
                 for (const catId in this.categories) {
                     let category = this.categories[catId]
                     categorySelection += '<option value="' + category + '">' + this.formatWeekdays([category]) + '</option>'
@@ -367,7 +561,13 @@ class MapManager {
         this.applyFilter('all', true);
 
         // Remove loading overlay.
-        document.getElementById('loading').remove()
+        const loading = document.getElementById('loading')
+        if (loading) loading.remove()
+
+        const status = document.getElementById('map-status')
+        if (status) {
+            status.textContent = features.length + ' muretti caricati. Usa Tab per entrare nella mappa. Frecce per scorrere i marker. Invio per aprire i dettagli. Esc per chiudere.'
+        }
 
         // Call handler.
         if (this.onDataReady !== undefined && typeof (this.onDataReady) == 'function') {

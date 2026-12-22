@@ -26,7 +26,7 @@ class FreestyleRapCypherMap {
 
         const cacheBuster = '?cb=' + Date.now();
         const baseUrl = 'https://rapscript.github.io/cypher-map/'
-        const cssUrl = baseUrl + 'map-style.css'
+        const cssUrl = baseUrl + 'map-style.css' + '?v=2026-12-22'
 
         CypherMapDOMHelper.loadCss('https://use.fontawesome.com/releases/v5.8.1/css/all.css')
         CypherMapDOMHelper.loadCss('https://unpkg.com/leaflet@1.6.0/dist/leaflet.css')
@@ -43,12 +43,19 @@ class FreestyleRapCypherMap {
     }
 
     async _init(mapElementId, options, baseUrl, cacheBuster) {
-        await CypherMapDOMHelper.loadScript('https://unpkg.com/leaflet@1.6.0/dist/leaflet.js')
-        await CypherMapDOMHelper.loadScript(baseUrl + 'includes/MapManager.js' + cacheBuster)
-        this.mapManager = new MapManager(mapElementId, options, baseUrl)
-        await CypherMapDOMHelper.loadScript(baseUrl + 'includes/LocationInfo.js' + cacheBuster)
-        const response = await fetch(baseUrl + 'data/current-avatars.geojson' + cacheBuster)
-        this.mapManager.applyGeoData(await response.text())
+        try {
+            await CypherMapDOMHelper.loadScript('https://unpkg.com/leaflet@1.6.0/dist/leaflet.js')
+            await CypherMapDOMHelper.loadScript(baseUrl + 'includes/MapManager.js' + cacheBuster)
+            this.mapManager = new MapManager(mapElementId, options, baseUrl)
+            await CypherMapDOMHelper.loadScript(baseUrl + 'includes/LocationInfo.js' + cacheBuster)
+            const response = await fetch(baseUrl + 'data/current-avatars.geojson' + cacheBuster)
+            if (!response.ok) throw new Error('HTTP ' + response.status)
+            this.mapManager.applyGeoData(await response.text())
+        } catch (error) {
+            console.error(error)
+            const status = document.getElementById('map-status')
+            if (status) status.textContent = 'Errore nel caricamento della mappa. Ricarica la pagina.'
+        }
     }
 }
 

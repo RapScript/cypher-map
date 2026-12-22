@@ -309,3 +309,70 @@
 @-moz-keyframes lh-mp-ctnr-spin { 100% { -moz-transform: rotate(360deg); } }
 @-webkit-keyframes lh-mp-ctnr-spin { 100% { -webkit-transform: rotate(360deg); } }
 @keyframes lh-mp-ctnr-spin { 100% { -webkit-transform: rotate(360deg); transform:rotate(360deg); } }
+
+/* Accessibility preview additions */
+.sr-only {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.leaflet-container a:focus-visible,
+.leaflet-container button:focus-visible,
+.leaflet-container select:focus-visible,
+.leaflet-container input:focus-visible {
+    outline: 3px solid #0b57d0;
+    outline-offset: 2px;
+}
+
+.leaflet-container .leaflet-marker-icon:focus {
+    outline: 4px solid #ffbf00;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px #111;
+    border-radius: 10px;
+    z-index: 10000 !important;
+}
+
+.muretto-map-hint {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    z-index: 1500;
+    max-width: calc(100% - 24px);
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: rgba(17, 17, 17, .94);
+    color: #fff;
+    font: 13px/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    text-align: center;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .12s ease;
+}
+
+body.muretto-marker-focused .muretto-map-hint {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .muretto-map-hint {
+        transition: none;
+    }
+    .lh-mp-ctnr .spinner {
+        animation: none;
+    }
+    .leaflet-fade-anim .leaflet-popup,
+    .leaflet-zoom-anim .leaflet-zoom-animated,
+    .leaflet-pan-anim .leaflet-zoom-animated {
+        transition: none !important;
+    }
+}
